@@ -1,0 +1,23 @@
+# Normalise line endings in the repository to LF regardless of who commits.
+# Windows checkouts still get CRLF in the working copy; what matters is that the
+# stored blobs are LF, so the build on Linux and diffs between machines are
+# stable rather than showing every line as changed.
+* text=auto eol=lf
+
+# Windows-only scripts. These are invoked by `powershell -File`, which is
+# happiest with CRLF, and they never run anywhere else.
+*.ps1 text eol=crlf
+
+# Binary — never touch these. `text=auto` would usually detect them, but being
+# explicit means a mis-detected font or image can't be corrupted by newline
+# translation on the way in or out.
+*.woff2 binary
+*.otf   binary
+*.ttf   binary
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.webp  binary
+*.avif  binary
+*.mp4   binary
+*.zip   binary

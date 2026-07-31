@@ -1,0 +1,27 @@
+node_modules
+dist
+dist-ssr
+.vite
+
+# Generated placeholder plates — regenerate with `npm run images:placeholders`.
+public/images/placeholders
+
+# Derivatives written by `npm run images:process`. Keep the sources.
+public/images/projects/**/derived
+
+# Derivatives written by `npm run images:deck`. Keep the sources.
+public/images/hero/**/derived
+
+.DS_Store
+Thumbs.db
+*.local
+.env
+.env.*
+!.env.example
+
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# Derivatives written by `npm run images:thumbs`. Keep the sources.
+public/images/capabilities/**/derived
